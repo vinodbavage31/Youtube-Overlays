@@ -1,0 +1,13 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden}
+body{background:#0b0d12;color:#d8dee6;font:24px/1.5 Consolas,"DejaVu Sans Mono",monospace}
+div,img,h1,pre{position:absolute}
+.log{overflow:hidden;font-family:inherit;white-space:pre}
+h1,.soc b{font-family:"Segoe UI",Arial,sans-serif;font-weight:800;line-height:1.2;color:#fff}
+.soc span{display:flex;align-items:center;gap:16px}
+.glow{animation:glow 3s ease-in-out infinite}
+.me{filter:drop-shadow(0 0 12px #7c3aed99)}
+@keyframes glow{50%{text-shadow:0 0 34px var(--a)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes breathe{50%{transform:scale(1.01,1.015)}}
+.soc img,.name h1,.name small{position:static}.name small{display:block}

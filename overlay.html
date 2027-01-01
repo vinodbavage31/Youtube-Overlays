@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>VB overlay</title><link rel="stylesheet" href="shared/base.css"><style>body{background:transparent}.green{background:#0f0}
+.deck{left:0;top:930px;width:1920px;height:150px;background:#11141a;border-top:3px solid #7c3aed}
+.deck:after{content:"";position:absolute;top:-3px;left:0;width:260px;height:3px;background:#ffb52e;animation:sweep 6s linear infinite}
+.me{left:12px;bottom:0;height:206px;transform-origin:bottom;animation:breathe 4.5s ease-in-out infinite}
+.name{left:250px;top:955px}.name h1{font-size:60px;white-space:nowrap}.name h1:after{content:"_";color:#a66bff;animation:blink .8s steps(1) infinite}
+.name small{color:#7f8b99;font-size:19px}
+.log{left:690px;top:946px;width:560px;height:120px;font-size:17px;line-height:23px;border:1px solid #2c333f;padding:2px 14px}
+.soc{left:1275px;top:948px;width:370px}.soc span{height:38px;font-size:24px;animation:hl 9s infinite}.soc span:nth-child(2){animation-delay:3s}.soc span:nth-child(3){animation-delay:6s}.soc img{height:28px}
+.bg{right:40px;top:975px;height:44px}.live{right:40px;top:1030px;color:#ff4b4b;font-size:20px;animation:blink 2s infinite}
+@keyframes sweep{from{transform:translateX(-260px)}to{transform:translateX(1920px)}}
+@keyframes hl{0%,30%{transform:translateX(14px);filter:brightness(1.5)}36%,100%{transform:none}}</style><body class="overlay"><div class="deck"></div><img class="me" src="assets/me.png"><div class="name"><h1 id="n"></h1><small>SWE // IGL · BGMI</small></div><pre class="log" data-log="5" data-speed="260"></pre><div class="soc"><span><img src="assets/yt.png"><b data-c="youtube"></b></span><span><img src="assets/ig.png"><b data-c="instagram"></b></span><span><img src="assets/ign.png"><b data-c="ign"></b></span></div><img class="bg" src="assets/bgmi.png"><div class="live">● LIVE <span data-up></span></div><script src="shared/config.js"></script><script src="shared/fx.js"></script><script>if(C.greenScreen)document.body.classList.add('green');retype(document.getElementById('n'),C.titles)</script></body></html>
